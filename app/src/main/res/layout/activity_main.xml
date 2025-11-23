@@ -8,6 +8,14 @@
     android:gravity="center"
     tools:context=".MainActivity">
 
+    <TextView
+        android:id="@+id/text_display"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="..."
+        android:textSize="24sp"
+        android:layout_marginBottom="40dp"/>
+
     <EditText
         android:id="@+id/text_name"
         android:layout_width="match_parent"
